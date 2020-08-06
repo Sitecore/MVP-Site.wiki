@@ -79,7 +79,6 @@ Deploy the Sitecore application instances using the following command.
 (Wait for all deployments to show 'green' in the dashboard - this can take a while!)
 
 ### Serialisation 
-- Run `dotnet sitecore login -a https://mvp-id.robearlam.com -h https://mvp-cm.robearlam.com --allow-write true` to authenticate your CLI with Id Server
+- Run `dotnet sitecore login --auth <<ID_HOST_URL>> --cm <<CM_URL>> --allow-write true` to authenticate your CLI with Id Server
 - Run `dotnet sitecore ser push` to push the content items to Sitecore
 - Run `dotnet sitecore publish` to publish the content items
-- Browse the the rendering host URL in your browser (https://mvp.robearlam.com)
