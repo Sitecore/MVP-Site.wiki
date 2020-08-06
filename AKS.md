@@ -1,5 +1,3 @@
-# AKS
-
 These instructions are pretty high level, but should help people get up and running in AKS
 
 ## Creating an AKS Instance
