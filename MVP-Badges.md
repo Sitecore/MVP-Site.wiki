@@ -1,4 +1,5 @@
 **Year	Category	URL**
+
 2020	Ambassador	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Ambassador_2020.jpg
 
 2020	Commerce	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Commerce_2020.jpg
