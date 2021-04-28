@@ -1,5 +1,11 @@
 **Year	Category	URL**
 
+2021	Ambassador	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Ambassador_2021.jpg
+
+2021	Strategy	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Strategy_2021.jpg
+
+2021	Technology	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Technology_2021.jpg
+
 2020	Ambassador	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Ambassador_2020.jpg
 
 2020	Commerce	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Commerce_2020.jpg
