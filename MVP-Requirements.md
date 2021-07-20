@@ -41,3 +41,20 @@
 4. They can fill in multi-page form and save it to come back later
 5. Once their application is final they can submit it for review
 6. Application is open from Nov 1 to Nov 30 8pm PST
+
+***
+
+## [MVP Application Portal Extra Features](#mvp-application-portal-additional-features)
+1. Notification for the invited applicants if they did not start filling in the form
+2. Notification for applicants started the form but did not submit it (last 7 days daily)
+3. Automatic backup of the application data
+4. Daily report of invitations/applications in progress/applications submitted
+
+***
+
+## [MVP Review Portal](#mvp-review-portal)
+1. To be able to review individual applications by multiple reviewers (Corporate, Regional, MVP)
+2. To be able to assign security for regional, corporate and MVP reviewers by category, country or individually
+3. Save verdicts (Yes, No, Maybe) along with Comments from reviewers
+4. An interface where the summary of the verdicts can be seen and a final Verdict can be assigned
+5. Create reports by category, country, company, etc.
