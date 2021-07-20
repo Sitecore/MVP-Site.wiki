@@ -1,4 +1,4 @@
-# [MVP Edit Profile](#mvp-profile-edit)
+## [MVP Edit Profile](#mvp-profile-edit)
 1. Users with the MVP flag should be able to “edit” their profile
 2. Gravatar email address
 3. Profile links
@@ -6,7 +6,7 @@
 
 ***
 
-# [MVP View Profile](#mvp-profile-view)
+## [MVP View Profile](#mvp-profile-view)
 1. From the search results link to the individual pages (MVP profiles)
 2. MVP awards are presented as badges
 3. Gravatar (or similar) solution to display profile photos
@@ -14,7 +14,30 @@
 
 ***
 
-# [MVP Search](#mvp-coveo-search)
+## [MVP Search](#mvp-coveo-search)
 1. Search based on names and filters by category, country and year
 2. Information provided in a Json file
 3. Display result with name, year+category (badge) and country
+
+***
+
+## [OKTA integration](#mvp-OKTA-integration)
+1. Be able to log in with External Okta account
+2. Link MVP profiles to Okta accounts 
+
+***
+
+## [MVP License Request](#mvp-license-request)
+1. Authenticated MVPs should be able to request a license through the portal
+2. Integrate with the LOS API
+3. Integrate with Developer Tools License API
+
+***
+
+## [MVP Application portal](#mvp-application-portal)
+1. Using Okta authentication Applicants can log in
+2. They can see if they are invited or not
+3. Interface for Sitecore employees (separate site w/ internal Okta?) and existing MVPs (MVP flag) to invite (first recommendation) or recommend someone
+4. They can fill in multi-page form and save it to come back later
+5. Once their application is final they can submit it for review
+6. Application is open from Nov 1 to Nov 30 8pm PST
