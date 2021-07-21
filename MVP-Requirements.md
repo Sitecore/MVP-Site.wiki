@@ -1,3 +1,16 @@
+## [MVP View Profile](#mvp-profile-view)
+1. Ability to have profile searchable 
+2. MVP awards are presented as badges
+3. Gravatar (or similar) solution to display profile photos
+4. Optionally link to Twitter, LinkedIn, Community and StackExchange profiles
+
+* Ability to link to badges: https://github.com/Sitecore/MVP-Site/wiki/MVP-Badges
+* Search will be based on Name, category and year 
+* Fields: Name, category, year, country, Gravatar (based on email/id), bio with text limit (2000 limit)
+* Badge entity would have year and category as this can change yearly 
+* Based on initial import, will be able to update own profile 
+
+***
 
 ## [MVP Edit Profile](#mvp-profile-edit)
 1. Users with the MVP flag should be able to “edit” their profile
@@ -7,15 +20,7 @@
 
 ***
 
-## [MVP View Profile](#mvp-profile-view)
-1. From the search results link to the individual pages (MVP profiles)
-2. MVP awards are presented as badges
-3. Gravatar (or similar) solution to display profile photos
-4. Optionally link to Twitter, LinkedIn, Community and StackExchange profiles
-
-***
-
-## [MVP Search](#mvp-coveo-search)
+## [MVP Search](#mvp-search)
 1. Search based on names and filters by category, country and year
 2. Information provided in a Json file
 3. Display result with name, year+category (badge) and country
@@ -24,7 +29,15 @@
 
 ## [OKTA integration](#mvp-OKTA-integration)
 1. Be able to log in with External Okta account
-2. Link MVP profiles to Okta accounts 
+2. Will leverage Okta for front end only, will not be used for backend as this will add additional complexity
+3. Link MVP profiles to Okta accounts 
+
+* Local host Url: https://mvp.sc.localhost
+* Single sign-on URL: 
+* Logout URL: 
+* Leverage open ID protocol 
+
+
 
 ***
 
