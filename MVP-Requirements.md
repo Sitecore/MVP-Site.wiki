@@ -30,16 +30,16 @@
 ***
 
 ## [OKTA integration](#mvp-OKTA-integration)
-1. Be able to log in with External Okta account
+**Background**:
+1. Be able to log-in with External Okta account
 2. Will leverage Okta for front end only, will not be used for backend as this will add additional complexity
 3. Link MVP profiles to Okta accounts 
 
+**Requirements**:
 * Local host Url: https://mvp.sc.localhost
 * Single sign-on URL: 
 * Logout URL: 
-* Leverage open ID protocol 
-
-
+* Leverage openID protocol 
 
 ***
 
