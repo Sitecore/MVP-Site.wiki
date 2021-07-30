@@ -111,3 +111,8 @@
 3. Save verdicts (Yes, No, Maybe) along with Comments from reviewers
 4. An interface where the summary of the verdicts can be seen and a final Verdict can be assigned
 5. Create reports by category, country, company, etc.
+
+## [Hosting Requirements](#mvp-hosting-req)
+**Background**
+1. 
+
