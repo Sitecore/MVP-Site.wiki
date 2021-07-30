@@ -8,6 +8,7 @@
 **Requirements**: 
 * Ability to link to badges: https://github.com/Sitecore/MVP-Site/wiki/MVP-Badges
 * Search will be based on Name, category and year 
+* Profile will be a Sitecore item: Tagging for category and year 
 * **Fields**: Name, category, year, country, Gravatar (based on email/id), bio with text limit (2000 limit)
 * Badge entity would be based on year and category as this can change yearly 
 * Based on initial import, will be able to update own profile 
@@ -21,6 +22,14 @@
 3. Profile links
 4. Optional biography
 
+**Requirements** 
+1. Will be able to login through Okta 
+2. Okta ID will be tied to profile 
+3. Update Gravitar 
+4. Profile links: LinkedIn Twitter 
+5. Optional bio 
+6. Location 
+
 ***
 
 ## [MVP Profile Import](#mvp-profile-import)
@@ -31,15 +40,11 @@
 4. Ability to import into Sitecore from Excel file 
 5. Import will include data from 2008 - 20021 
 
-**Requirements**
+**Notes**: 
+1. What format works best? Should it be JSON or CSV. Or keep as Excel 
+2. Format will be shared via email. Will update to include country 
 
-***
-
-## [MVP Search](#mvp-search)
-**Background**
-1. Search based on names and filters by category, country and year
-2. Information provided in a Json file
-3. Display result with name, year+category (badge) and country
+**Requirements**:
 
 ***
 
@@ -51,9 +56,23 @@
 
 **Requirements**:
 * Local host Url: https://mvp.sc.localhost
-* Single sign-on URL: 
-* Logout URL: 
+* Single sign-on URL: to be shared via email 
+* Logout URL: to be shared via email 
 * Leverage openID protocol 
+* Implicit flow w/ key 
+* Determine how this is passed back from private server  
+
+**Links**
+1. https://developer.okta.com/docs/guides/implement-auth-code-pkce/overview/
+
+***
+
+## [MVP Search](#mvp-search)
+**Background**:
+1. Search based on names and filters by category, country and year
+2. Display result with name, year+category (badge) and country
+3. Results will be displayed in a listview 
+4. Leverage design for corp site. (Tamas to provide HTML)
 
 ***
 
