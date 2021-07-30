@@ -8,8 +8,8 @@
 **Requirements**: 
 * Ability to link to badges: https://github.com/Sitecore/MVP-Site/wiki/MVP-Badges
 * Search will be based on Name, category and year 
-* Fields: Name, category, year, country, Gravatar (based on email/id), bio with text limit (2000 limit)
-* Badge entity would have year and category as this can change yearly 
+* **Fields**: Name, category, year, country, Gravatar (based on email/id), bio with text limit (2000 limit)
+* Badge entity would be based on year and category as this can change yearly 
 * Based on initial import, will be able to update own profile 
 
 ***
@@ -20,6 +20,17 @@
 2. Gravatar email address
 3. Profile links
 4. Optional biography
+
+***
+
+## [MVP Profile Import](#mvp-profile-import)
+**Background**
+1. Ability to import historical MVP nominee's into Sitecore 
+2. Import will be performed through a job 
+3. Ability to have tagging 
+4. Import will include data from 2008 - 20021 
+
+**Requirements**
 
 ***
 
