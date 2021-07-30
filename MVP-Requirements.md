@@ -15,6 +15,7 @@
 ***
 
 ## [MVP Edit Profile](#mvp-profile-edit)
+**Background**
 1. Users with the MVP flag should be able to “edit” their profile
 2. Gravatar email address
 3. Profile links
@@ -23,6 +24,7 @@
 ***
 
 ## [MVP Search](#mvp-search)
+**Background**
 1. Search based on names and filters by category, country and year
 2. Information provided in a Json file
 3. Display result with name, year+category (badge) and country
@@ -44,6 +46,7 @@
 ***
 
 ## [MVP License Request](#mvp-license-request)
+**Background**
 1. Authenticated MVPs should be able to request a license through the portal
 2. Integrate with the LOS API
 3. Integrate with Developer Tools License API
@@ -51,6 +54,7 @@
 ***
 
 ## [MVP Application portal](#mvp-application-portal)
+**Background**
 1. Using Okta authentication Applicants can log in
 2. They can see if they are invited or not
 3. Interface for Sitecore employees (separate site w/ internal Okta?) and existing MVPs (MVP flag) to invite (first recommendation) or recommend someone
@@ -61,6 +65,7 @@
 ***
 
 ## [MVP Application Portal Extra Features](#mvp-application-portal-additional-features)
+**Background**
 1. Notification for the invited applicants if they did not start filling in the form
 2. Notification for applicants started the form but did not submit it (last 7 days daily)
 3. Automatic backup of the application data
@@ -69,6 +74,7 @@
 ***
 
 ## [MVP Review Portal](#mvp-review-portal)
+**Background**
 1. To be able to review individual applications by multiple reviewers (Corporate, Regional, MVP)
 2. To be able to assign security for regional, corporate and MVP reviewers by category, country or individually
 3. Save verdicts (Yes, No, Maybe) along with Comments from reviewers
