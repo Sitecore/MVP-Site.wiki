@@ -28,7 +28,8 @@
 1. Ability to import historical MVP nominee's into Sitecore 
 2. Import will be performed through a job 
 3. Ability to have tagging 
-4. Import will include data from 2008 - 20021 
+4. Ability to import into Sitecore from Excel file 
+5. Import will include data from 2008 - 20021 
 
 **Requirements**
 
