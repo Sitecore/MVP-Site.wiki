@@ -92,6 +92,8 @@
 4. They can fill in multi-page form and save it to come back later
 5. Once their application is final they can submit it for review
 6. Application is open from Nov 1 to Nov 30 8pm PST
+7. Will be saved as Sitecore item (no notifications are needed) 
+8. 4 different forms and will be submitted together 
 
 ***
 
