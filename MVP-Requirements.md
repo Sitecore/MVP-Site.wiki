@@ -63,7 +63,7 @@
 * Determine how this is passed back from private server  
 
 **Links**
-1. https://developer.okta.com/docs/guides/implement-auth-code-pkce/overview/
+1. https://github.com/Sitecore/MVP-Site/wiki/Okta-Integration-Details
 
 ***
 
