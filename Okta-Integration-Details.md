@@ -1,9 +1,9 @@
-NON-PROD OKTA APP
-Guide: https://developer.okta.com/docs/guides/sign-into-web-app/aspnet/create-okta-application/
+# NON-PROD OKTA APP
+* Guide: https://developer.okta.com/docs/guides/sign-into-web-app/aspnet/create-okta-application/
 
 ***
 
-SETTINGS:
+## SETTINGS:
 ================================================
 
 Application > Type: Web
@@ -36,9 +36,10 @@ Application > Type: Web
 
 ***
 
+## Keys:
+================================================
 
 Need following data from Okta app definition for integration:
-================================================
 
 * Client ID
 * Client secret 
