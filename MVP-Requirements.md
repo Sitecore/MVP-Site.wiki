@@ -88,12 +88,22 @@
 **Background**
 1. Using Okta authentication Applicants can log in
 2. They can see if they are invited or not
+   - Flag to show is able to apply 
+      - Could have it on the OKTA account 
+      - Or can be a flag on their profile 
+      - Need to grab save status to profile so that application can be saved 
 3. Interface for Sitecore employees (separate site w/ internal Okta?) and existing MVPs (MVP flag) to invite (first recommendation) or recommend someone
 4. They can fill in multi-page form and save it to come back later
-5. Once their application is final they can submit it for review
+   - This will be a Sitecore form 
+5. Once their application is final they can submit it for MVP review
+   - No alert is needed, they will be reviewed once application process is closed 
 6. Application is open from Nov 1 to Nov 30 8pm PST
-7. Will be saved as Sitecore item (no notifications are needed) 
+   - Need to determine current server location for timestamp to open
+   - Leverage personalization for page on sitecore to show the form 
+      - Otherwise, show application is currently closed 
+7. Will be saved as Sitecore item
 8. 4 different forms and will be submitted together 
+   - Do these need to be 4 forms, or can the be broken out into steps
 
 ***
 
