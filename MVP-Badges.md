@@ -1,54 +1,94 @@
-**Year	Category	URL**
+**2010**
 
-2021	Ambassador	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Ambassador_2021.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2010-Sitecore_MVP_logo.jpg
 
-2021	Strategy	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Strategy_2021.jpg
+**2011**
 
-2021	Technology	https://mvp.sitecore.com/-/media/MVP2021/Sitecore_MVP_Technology_2021.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2011-Sitecore_MVP_logo.jpg
 
-2020	Ambassador	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Ambassador_2020.jpg
+**2013**
 
-2020	Commerce	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Commerce_2020.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2013-Sitecore_MVP_logo.png
 
-2020	Strategy	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Strategy_2020.jpg
+**2014**
 
-2020	Technology	https://mvp.sitecore.com/-/media/MVP2020/Sitecore_MVP_Technology_2020.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2014-Sitecore_MVP_logo.png
 
-2019	Ambassador	https://mvp.sitecore.com/-/media/MVP2019/Sitecore_MVP_Ambassador_2019.jpg 
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2014-Sitecore_MVP_Digital_Strategist.jpg
 
-2019	Commerce	https://mvp.sitecore.com/-/media/MVP2019/Sitecore_MVP_Commerce_2019.jpg 
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2014-Sitecore_MVP_Technology.jpg
 
-2019	Strategy	https://mvp.sitecore.com/-/media/MVP2019/Sitecore_MVP_Strategy_2019.jpg 
+**2015**
 
-2019	Technology	https://mvp.sitecore.com/-/media/MVP2019/Sitecore_MVP_Technology_2019.jpg 
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2015-Sitecore_MVP_logo.png
 
-2018	Ambassador	https://mvp.sitecore.com/-/media/MVP2018/Sitecore_MVP_Ambassador_2018.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2015-Sitecore_MVP_Digital_Strategist.jpg
 
-2018	Commerce	https://mvp.sitecore.com/-/media/MVP2018/Sitecore_MVP_Commerce_2018.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2015-Sitecore_MVP_Technology.jpg
 
-2018	Strategy	https://mvp.sitecore.com/-/media/MVP2018/Sitecore_MVP_Strategy_2018.jpg
+**2016**
 
-2018	Technology	https://mvp.sitecore.com/-/media/MVP2018/Sitecore_MVP_Technology_2018.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2016-Sitecore_MVP_logo.png
 
-2017	Cloud	https://mvp.sitecore.com/-/media/MVP2017/Sitecore_MVP_Cloud_2017.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2016-Sitecore_MVP_Commerce.png
 
-2017	Commerce	https://mvp.sitecore.com/-/media/MVP2017/Sitecore_MVP_Commerce_2017.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2016-Sitecore_MVP_Digital_Strategist.png
 
-2017	Digital Strategist	https://mvp.sitecore.com/-/media/MVP2017/Sitecore_MVP_Digital_Strategist_2017.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2016-Sitecore_MVP_Technology.png
 
-2017	Technology	https://mvp.sitecore.com/-/media/MVP2017/Sitecore_MVP_Technology_2017.png
+**2017**
 
-2016	Commerce	https://mvp.sitecore.com/-/media/MVP2016/Sitecore_MVP_Commerce_2016.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2017-Sitecore_MVP_logo.png
 
-2016	Digital Strategist	https://mvp.sitecore.com/-/media/MVP2016/Sitecore_MVP_Digital_Strategist_2016.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2017-Sitecore_MVP_Cloud.png
 
-2016	Technology	https://mvp.sitecore.com/-/media/MVP2016/Sitecore_MVP_Technology_2016.png
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2017-Sitecore_MVP_Commerce.png
 
-2015	Digital Strategist	https://mvp.sitecore.com/-/media/MVP2015/Sitecore_MVP_Digital_Strategist_2015.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2017-Sitecore_MVP_Digital_Strategist.png
 
-2015	Technology	https://mvp.sitecore.com/-/media/MVP2015/Sitecore_MVP_Technology_2015.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2017-Sitecore_MVP_Technology.png
 
-2014	Digital Strategist	https://mvp.sitecore.com/-/media/MVP2014/Sitecore_MVP_Digital_Strategist_2014.jpg
+**2018**
 
-2014	Technology	https://mvp.sitecore.com/-/media/MVP2014/Sitecore_MVP_Technology_2014.jpg
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_logo.png
 
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Ambassador.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Commerce.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Strategy.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Technology.jpg
+
+**2019**
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_logo.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_Ambassador.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_Commerce.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_Strategy.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_Technology.jpg
+
+**2020**
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2020-Sitecore_MVP_logo.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2020-Sitecore_MVP_Ambassador.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2020-Sitecore_MVP_Commerce.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2020-Sitecore_MVP_Strategy.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2020-Sitecore_MVP_Technology.jpg
+
+**2021**
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_logo.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Ambassador.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Strategy.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Technology.jpg
