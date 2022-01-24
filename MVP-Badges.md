@@ -61,6 +61,7 @@ https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Strategy.jpg
 https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2018-Sitecore_MVP_Technology.jpg
 
 **2019**
+
 https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_logo.jpg
 
 https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2019-Sitecore_MVP_Ambassador.jpg
@@ -92,3 +93,13 @@ https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Ambassador.jp
 https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Strategy.jpg
 
 https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2021-Sitecore_MVP_Technology.jpg
+
+**2022**
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2022-Sitecore_MVP_logo.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2022-Sitecore_MVP_Ambassador.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2022-Sitecore_MVP_Strategy.jpg
+
+https://mvp-cd.sitecore.com/-/media/MVPsite/Logo/2022-Sitecore_MVP_Technology.jpg
